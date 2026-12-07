@@ -5,26 +5,26 @@
 # the lead to review regardless of who else approves.
 
 # Lead reviews everything by default
-*                                    @mdminhaj-2106
+*                                    @maxxhaj
 
 # Auth, payments, identity, and registration are high-risk — lead review required
-apps/api/src/auth/                   @mdminhaj-2106
-apps/api/src/payments/               @mdminhaj-2106
-apps/api/src/identity/               @mdminhaj-2106
-apps/api/src/registration/           @mdminhaj-2106
+apps/api/src/auth/                   @maxxhaj
+apps/api/src/payments/               @maxxhaj
+apps/api/src/identity/               @maxxhaj
+apps/api/src/registration/           @maxxhaj
 
 # Schema migrations are high-risk — lead review required
-apps/api/prisma/                     @mdminhaj-2106
+apps/api/prisma/                     @maxxhaj
 
 # Architecture config documents — lead keeps these accurate
-.claude/reference/                   @mdminhaj-2106
-CONSTITUTION.md                      @mdminhaj-2106
-CLAUDE.md                            @mdminhaj-2106
+.claude/reference/                   @maxxhaj
+CONSTITUTION.md                      @maxxhaj
+CLAUDE.md                            @maxxhaj
 
 # Frontend — senior frontend owns it with lead as fallback
-apps/web/                            @Anjney-Lawaniya @mdminhaj-2106
-packages/ui/                         @Anjney-Lawaniya @mdminhaj-2106
+apps/web/                            @Anjney-Lawaniya @maxxhaj
+packages/ui/                         @Anjney-Lawaniya @maxxhaj
 
 # Infra and CI — lead owns
-.github/                             @mdminhaj-2106
-docker-compose.yml                   @mdminhaj-2106
+.github/                             @maxxhaj
+docker-compose.yml                   @maxxhaj
