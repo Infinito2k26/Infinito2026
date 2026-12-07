@@ -2,7 +2,7 @@
 
 > **Status:** Implemented (core system) — see §9 for what shipped vs. what's still future work
 > **Last updated:** 2026-09-06
-> **Owner:** Lead / Architect (mdminhaj-2106)
+> **Owner:** Lead / Architect (maxxhaj)
 
 The core CA system described in §§1–3 and §§5.4, 6, 7, 8 below is built and merged
 into `develop` (PRs #27, #28, #30). The social-platform OAuth/API-verification

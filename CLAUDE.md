@@ -60,7 +60,7 @@ Full rules are in `CONSTITUTION.md`. The non-negotiables:
 
 | Role | GitHub Handle |
 |------|--------------|
-| Lead / Architect | mdminhaj-2106 |
+| Lead / Architect | maxxhaj |
 | Senior Backend | Saad-Manda |
 | Junior Backend | ansariowais669-hub |
 | Junior Backend | Mahendra-seervi |
@@ -73,7 +73,7 @@ Full rules are in `CONSTITUTION.md`. The non-negotiables:
 
 | Issue | Track | Assignee | Branch |
 |-------|-------|----------|--------|
-| #5 Core API Scaffolding | Lead/API | mdminhaj-2106 | `feature/core-api-scaffolding` |
+| #5 Core API Scaffolding | Lead/API | maxxhaj | `feature/core-api-scaffolding` |
 | #2 Prisma Schema + Seed | Backend/DB | ansariowais669-hub (review: Saad-Manda) | `feature/database-baseline` |
 | #3 Design Tokens + Layout | Frontend | Anjney-Lawaniya + jamanrao-beep + Himanshi-05 | `feature/ui-shell` |
 
